@@ -1,0 +1,8 @@
+<?php
+
+include "db.php";
+
+$query = file_get_contents("./db.sql");
+$pdo->exec($query);
+
+echo "Database queried successfully";
